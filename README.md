@@ -10,7 +10,7 @@
 
 ### [⬇️ Скачать последнюю версию](https://github.com/funnynewguy001/Otus-SKDA/releases/latest)
 
-[Официальный сайт](https://otusrp.dpdns.org)
+[Официальный сайт](https://otusrp.dpdns.org) · [Проверить скачанный файл](https://otusrp.dpdns.org/#verify) · [Подтверждённая страница Otus](https://github.com/otus-rp)
 
 </div>
 
